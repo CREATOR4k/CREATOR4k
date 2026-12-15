@@ -26,4 +26,4 @@
 
 ### 📫 Контакты для связи
 
-* **Telegram:** [@Chypik_Chapik](https://web.telegram.org/k/#@script_zero_oxjs)
+* **Telegram:** [@Chypik_Chapik](https://web.telegram.org/k/#@Chypik_Chapik)
