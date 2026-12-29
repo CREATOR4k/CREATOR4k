@@ -8,7 +8,7 @@
 * **Backend:** FastAPI, Django, Node.js (Express)
 * **Frontend:** React, HTML5, CSS3 / Tailwind
 * **Databases & DevOps:** MySQL, Docker, Git, Linux (CLI)
-* **Стек:** FastAPI, PostgreSQL, SQLAlchemy, Docker.
+* **Стек:** FastAPI, Aiogram, Docker.
 
 ---
 
